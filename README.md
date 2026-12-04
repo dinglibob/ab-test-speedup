@@ -76,6 +76,7 @@ cuped - на **4 068** пользователей раньше, 95% ДИ [3 420,
     ├── ab_test_speedup.ipynb
     ├── requirements.txt
     ├── .gitignore
+    ├── LICENSE
     └── README.md
 
 
