@@ -1,0 +1,21 @@
+data/*.csv
+data/*.parquet
+!data/ab_test_data.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+*.egg-info/
+
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+*.swp
+
+# Kaggle credentials
+~/.kaggle/
+kaggle.json
